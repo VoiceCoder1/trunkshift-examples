@@ -1,0 +1,12 @@
+source_switch,source_port,destination_switch,destination_port,description,access_vlan,voice_vlan,device_type,expected_mac,notes
+SW-IDF2-OLD,Gi1/0/1,SW-IDF2-NEW,Gi1/0/4,DESK-2F-101,20,30,phone+workstation,0200.5e10.0101,Cable landed on a different port; match by MAC
+SW-IDF2-OLD,Gi1/0/2,SW-IDF2-NEW,Gi1/0/7,DESK-2F-102,20,30,phone+workstation,0200.5e10.0102,
+SW-IDF2-OLD,Gi1/0/3,SW-IDF2-NEW,Gi1/0/9,AP-2F-EAST,40,,access-point,0200.5e40.0a01,Check PoE budget on destination slot
+SW-IDF2-OLD,Gi1/0/4,SW-IDF2-NEW,Gi1/0/12,AP-2F-WEST,40,,access-point,0200.5e40.0a02,Check PoE budget on destination slot
+SW-IDF2-OLD,Gi1/0/5,SW-IDF2-NEW,Gi1/0/15,BADGE-READER-2F,50,,iot,0200.5e50.0b01,Port security maximum 1
+SW-IDF2-OLD,Gi1/0/6,SW-IDF2-NEW,Gi1/0/18,CAMERA-2F-LOBBY,50,,iot,0200.5e50.0c01,
+SW-IDF2-OLD,Gi1/0/7,SW-IDF2-NEW,Gi1/0/21,PRINTER-2F,20,,printer,0200.5e10.0701,
+SW-IDF2-OLD,Gi1/0/8,SW-IDF2-NEW,Gi1/0/22,SPARE,20,,unused,,Source port was shut down; leave destination untouched unless confirmed
+SW-IDF2-B,Gi1/0/1,SW-IDF2-NEW,Gi2/0/2,DESK-2F-201,20,30,phone+workstation,0200.5e10.0201,Second source switch lands on slot 2
+SW-IDF2-B,Gi1/0/2,SW-IDF2-NEW,Gi2/0/6,AP-2F-NORTH,40,,access-point,0200.5e40.0a03,
+SW-IDF2-B,Gi1/0/3,SW-IDF2-NEW,Gi2/0/8,PRINTER-2F-COPY,60,,printer,0200.5e60.0d01,VLAN 60 exists only on SW-IDF2-B; confirm it is in the destination VLAN database and allowed on the uplink
